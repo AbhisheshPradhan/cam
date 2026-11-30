@@ -2,6 +2,8 @@
 
 A tiny macOS app that opens a small floating window showing your camera. That's all it does.
 
+![The cam window floating over a terminal after running cam](assets/screenshot.png)
+
 - **Floating mirror.** A borderless 320×240 window that starts in the bottom-right corner and stays above other windows. The video is mirrored like a selfie camera.
 - **Doesn't take focus.** The window shows up without taking keyboard focus, so you keep typing wherever you were.
 - **Runs detached.** `cam` gives you your prompt back right away, and the window stays open after you close the terminal.
